@@ -5,6 +5,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Talha Naveed | Senior Unity Game Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mediaqueries.css" />
   </head>
@@ -12,7 +15,7 @@
 
     <!-- ========= Desktop Navigation ========= -->
     <nav id="desktop-nav">
-      <div class="logo">Raja Talha Naveed</div>
+      <div class="logo"><span class="logo-mark">TN</span>Raja Talha Naveed</div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -26,7 +29,7 @@
 
     <!-- ========= Mobile Hamburger Navigation ========= -->
     <nav id="hamburger-nav">
-      <div class="logo">Raja Talha Naveed</div>
+      <div class="logo"><span class="logo-mark">TN</span>Raja Talha Naveed</div>
       <div class="hamburger-menu">
         <div class="hamburger-icon" onclick="toggleMenu()">
           <span></span>
@@ -49,9 +52,10 @@
         <img src="./assets/mypiccircular.png" alt="Talha Naveed profile picture" />
       </div>
       <div class="section__text">
-        <p class="section__text__p1">Hello, I'm</p>
+        <p class="section__text__p1 hero-tag">PLAYER 1 READY</p>
         <h1 class="title">Talha Naveed</h1>
-        <p class="section__text__p2">Senior Unity Game Developer</p>
+        <p class="section__text__p2"><span class="type">Senior Unity Game Developer</span></p>
+        <p class="hero-lead">5 years shipping casual, hyper-casual and FPS mobile games. I build gameplay systems, run LiveOps, and use AI agents to ship faster.</p>
         <div class="btn-container">
           <button
             class="btn btn-color-2"
@@ -623,39 +627,6 @@
 
     <script src="script.js"></script>
 
-    <!-- Minimal additions to existing styles -->
-    <style>
-      .current-badge {
-        display: inline-block;
-        background: #2ecc71;
-        color: #fff;
-        font-size: 0.65rem;
-        font-weight: 700;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        padding: 0.15rem 0.6rem;
-        border-radius: 20px;
-        vertical-align: middle;
-      }
-      .logo-fallback {
-        width: 60px;
-        height: 60px;
-        background: #1a1a2e;
-        color: #7c5cfc;
-        font-size: 1.3rem;
-        font-weight: 800;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 8px;
-      }
-      .project-stats-line {
-        font-size: 0.85rem;
-        font-weight: 600;
-        margin: 0.3rem 0 0.5rem;
-        opacity: 0.75;
-      }
-    </style>
 
   </body>
 </html>

@@ -1,152 +1,59 @@
-/* =====================
-   RESPONSIVE DESIGN
-   ===================== */
-   .project-about-containers {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
-    gap: 20px; 
+/* ================= Laptop ================= */
+@media screen and (max-width: 1400px) {
+  .arrow { display: none; }
 }
 
-
-
-.project-description {
-    flex-grow: 1; /* Ensures descriptions take equal space */
-    min-height: 120px; /* Adjust based on content */
-}
-   
-/* Large Desktops (1600px and below) */
-.text-container p {
-  line-height: 1.8; /* Adds space between lines (adjust as needed) */
-  margin-bottom: 15px; /* Adds space between paragraphs */
-}
-@media (max-width: 1600px) {
-  #experience {
-    margin-top: 10rem; /* Add spacing above experience section */
-  }
-}
-
-/* Medium Desktops (1400px and below) */
-@media (max-width: 1400px) {
-  #profile {
-    height: auto;
-    margin-bottom: 6rem; /* Adjust profile section spacing */
-  }
-  
-  .about-containers {
-    flex-wrap: wrap; /* Wrap about section containers */
-  }
-  
-  #experience {
-    margin-top: 10rem; /* Maintain experience section spacing */
-  }
-  
-  #contact,
-  #projects {
-    height: fit-content; /* Make sections fit their content */
-  }
-}
-
-/* Tablets (1200px and below) */
-@media (max-width: 1200px) {
-  #desktop-nav {
-    display: none; /* Hide desktop navigation */
-  }
-  
+/* ================= Tablet ================= */
+@media screen and (max-width: 1200px) {
+  #desktop-nav { display: none; }
   #hamburger-nav {
-    display: flex; /* Show mobile hamburger menu */
-  }
-  
-  #experience {
-    margin-top: 4rem; /* Reduce experience section spacing */
-  }
-  
-  #profile,
-  .section-container {
-    display: block; /* Switch to block layout */
-  }
-  
-  .arrow {
-    right: 1rem;
-    bottom: 1.5rem; /* Adjust arrow positioning */
-  }
-  
-  section,
-  .section-container {
-    height: fit-content; /* Make sections fit content */
-  }
-  
-  section {
-    margin: 0 5%;
-    padding: 4rem 0; /* Add section padding */
-  }
-  
-  .section__pic-container {
-    width: 275px;
-    height: 275px; /* Resize profile picture container */
-    margin: 0 auto 2rem;
-  }
-  
-  .about-containers {
-    margin-top: 0;
-    gap: 1rem; /* Adjust about section spacing */
-  }
-}
-
-/* Mobile Devices (768px and below) */
-@media (max-width: 768px) {
-  .recommendations-container {
-    grid-template-columns: 1fr; /* Single column recommendations */
-  }
-  
-  .recommendation-card {
-    padding: 1.2rem; /* Reduce card padding */
-  }
-  
-  .recommendation-img {
-    width: 50px;
-    height: 50px; /* Resize recommendation images */
-  }
-}
-
-/* Small Mobile (600px and below) */
-@media (max-width: 600px) {
-  #contact {
-    width: 100%;
-    max-width: 100vw; /* Full width contact section */
-    overflow-x: hidden;
-  }
-  
-  .contact-info-upper-container {
-    flex-direction: column; /* Stack contact info vertically */
-  }
-  
-  #profile {
-    padding-top: 2rem; /* Add profile top padding */
-  }
-  
-  footer {
-    min-height: 280px; /* Set footer minimum height */
-    margin-top: 10%;
-  }
-  
-  .nav-links {
-    flex-direction: column; /* Stack navigation links */
+    display: flex;
+    justify-content: space-between;
     align-items: center;
+    height: 72px;
+    padding: 0 5vw;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(15, 20, 25, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
   }
-  
-  .project-img {
-    width: 80%; /* Resize project images */
-  }
+  #profile { min-height: calc(100vh - 72px); }
+  .section__pic-container { width: 300px; height: 300px; }
 }
 
-/* Extra Small Mobile (480px and below) */
-@media (max-width: 480px) {
-  .recommendation-header {
-    flex-direction: column; /* Stack recommendation headers */
-    text-align: center;
+/* ================= Small tablet / large phone ================= */
+@media screen and (max-width: 900px) {
+  section { margin: 0 6vw; padding-top: 4rem; }
+  #profile {
+    flex-direction: column;
+    gap: 2.5rem;
+    padding-top: 3rem;
+    min-height: auto;
   }
-  
-  .recommendation-info {
-    text-align: center; /* Center recommendation text */
-  }
+  .section__pic-container { width: 240px; height: 240px; }
+  .section__text { text-align: center; }
+  #profile .section__text__p1,
+  #profile .title { text-align: center; }
+  .btn-container, #socials-container { justify-content: center; }
+  .hero-lead { margin-left: auto; margin-right: auto; }
+  .experience-container { padding-left: 2.2rem; }
+  .experience-card::before { left: calc(-2.2rem + 0.35rem); }
+  .experience-container::before { left: 0.9rem; }
+}
+
+/* ================= Phone ================= */
+@media screen and (max-width: 600px) {
+  body { font-size: 1rem; }
+  .logo { font-size: 0.95rem; }
+  .logo-mark { width: 34px; height: 34px; font-size: 0.8rem; }
+  .about-containers { grid-template-columns: 1fr; }
+  .experience-card { padding: 1.3rem; }
+  .experience-header { flex-direction: column; align-items: flex-start; }
+  .experience-company { font-size: 1.2rem; }
+  .project-about-containers,
+  .recommendations-container { grid-template-columns: minmax(0, 1fr); }
+  .contact-info-container { width: 100%; justify-content: center; }
+  .section__text__p2 { font-size: 0.66rem; }
 }
